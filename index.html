@@ -4,7 +4,6 @@
  article{position:relative;height:838.750000cqw}img,p{position:absolute;margin:0;display:block;white-space:pre-wrap}
  img{max-width:none!important}
  #comet20,#wake3{position:absolute;display:block;object-fit:cover;cursor:pointer}
- #wake3{height:auto!important;aspect-ratio:16/9;object-fit:contain}
  @media(max-width:960px){#comet20,#wake3{position:relative;left:auto!important;top:auto!important;width:80%!important;max-width:440px;height:auto!important;margin:0 0 10vw}}
  @media(max-width:960px){article{height:auto;padding:16vw 7vw}p,img{position:relative;left:auto!important;top:auto!important;width:100%!important;height:auto!important;margin:0 0 10vw}p{white-space:pre-wrap!important;font-size:clamp(14px,2vw,17px)!important;line-height:1.45!important;overflow-wrap:anywhere}article img[style]{width:80%!important;max-width:440px!important}img:nth-of-type(even){margin-left:auto}}@font-face{font-family:'EB Garamond';src:url(./assets/03.woff2)}</style><!--Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
 
@@ -203,8 +202,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #portrait21 img,#portrait21 canvas{position:absolute!important;inset:0!important;display:block;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;pointer-events:none}
 
 #portrait21:focus-visible{outline:3px solid #cbaaff;outline-offset:-3px}
-#portrait21 svg{box-sizing:border-box;position:absolute;right:3%;top:2%;width:7%;min-width:32px;background:#19131ec9;color:white;border-radius:50%;padding:1.6%;opacity:0;transition:opacity .25s}
-#portrait21.done:is(:hover,:focus-visible) svg{opacity:1}
+#portrait21 svg{box-sizing:border-box;position:absolute;right:3%;top:2%;width:7%;min-width:32px;background:#19131ec9;color:white;border-radius:50%;padding:1.6%;opacity:0}
+@media (any-hover:hover){#portrait21.done:hover svg{opacity:1;transition:opacity .25s}}
 @media(max-width:960px){#portrait21{position:relative;left:auto!important;top:auto!important;width:80%!important;max-width:440px!important;height:auto!important;aspect-ratio:1102/1468;margin:0 0 10vw}}
 </style><button type="button" id="portrait21" style="left:24.375000cqw;top:126.796875cqw;width:24.140625cqw;z-index:29;height:32.109375cqw;" aria-label="Replay sun and moon on the outdoor portrait"><img alt="A man in glasses and a yellow T-shirt standing outside a building in sunshine." width="1102" height="1468" src="./assets/08.png"><canvas width="1102" height="1468" aria-hidden="true"></canvas><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M4 9a9 9 0 1 1 0 7"/></svg></button>
 <script>(()=>{const button=document.getElementById('portrait21'),source='./assets/01.png';
@@ -333,7 +332,7 @@ Later, you kissed the tip of my nose and I felt like I would die.</p>
 <p style="left:42.890625cqw;top:433.750000cqw;width:10.781250cqw;z-index:17;font-family:'EB Garamond',Inter,sans-serif;font-weight:400;font-size:1.250000cqw;line-height:1.3125;letter-spacing:0.000000cqw;text-align:left;color:rgba(255,255,255,1);opacity:1;white-space:pre;"><em>sometime around 5 am</em></p>
 <p style="left:45.156250cqw;top:436.406250cqw;width:15.703125cqw;z-index:19;font-family:'EB Garamond',Inter,sans-serif;font-weight:400;font-size:1.250000cqw;line-height:1.3125;letter-spacing:0.000000cqw;text-align:left;color:rgba(255,255,255,1);opacity:1;">“Why does this keep happening”</p>
 <p style="left:42.890625cqw;top:440.703125cqw;width:17.187500cqw;z-index:18;font-family:'EB Garamond',Inter,sans-serif;font-weight:400;font-size:1.250000cqw;line-height:1.3125;letter-spacing:0.000000cqw;text-align:left;color:rgba(255,255,255,1);opacity:1;">“... I am so lost in you.”</p>
-<video id="wake3" aria-label="Boat wake at sea" style="left:37.578125cqw;top:463.515625cqw;width:26.953125cqw;z-index:10;height:auto;" autoplay muted loop playsinline poster="./assets/wake-trimmed.jpg" preload="auto" src="./assets/wake-trimmed.mp4"></video>
+<video id="wake3" aria-label="Boat wake at sea" style="left:37.578125cqw;top:463.515625cqw;width:26.953125cqw;z-index:10;height:20.234375cqw;" autoplay muted loop playsinline poster="./assets/wake-trimmed.jpg" preload="auto" src="./assets/wake-trimmed.mp4"></video>
 <script>(()=>{
  const video=document.getElementById('wake3');
  video.muted=true;
