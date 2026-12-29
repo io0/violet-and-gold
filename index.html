@@ -288,7 +288,7 @@ Promise.all([photo.decode(),art.decode()]).then(()=>{
      if(entry.isIntersecting) timer=setTimeout(()=>{
        observer.disconnect();
        play();
-     },Math.max(0,entry.time+2000-performance.now()));
+     },Math.max(0,entry.time+1000-performance.now()));
    }
  });
  button.onclick=()=>{clearTimeout(timer);observer.disconnect();play()};
