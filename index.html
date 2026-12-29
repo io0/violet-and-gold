@@ -3,8 +3,8 @@
  body{margin:0;background:rgba(17,16,23,1)}main{container-type:inline-size;max-width:1280.0px;margin:auto}
  article{position:relative;height:838.750000cqw}img,p{position:absolute;margin:0;display:block;white-space:pre-wrap}
  img{max-width:none!important}
- #comet20,#wake3{position:absolute;display:block;object-fit:cover;cursor:pointer}
- @media(max-width:960px){#comet20,#wake3{position:relative;left:auto!important;top:auto!important;width:80%!important;max-width:440px;height:auto!important;margin:0 0 10vw}}
+ #comet20,#wake3,#sunset-ucla{position:absolute;display:block;object-fit:cover;cursor:pointer}
+ @media(max-width:960px){#comet20,#wake3,#sunset-ucla{position:relative;left:auto!important;top:auto!important;width:80%!important;max-width:440px;height:auto!important;margin:0 0 10vw}}
  @media(max-width:960px){article{height:auto;padding:16vw 7vw}p,img{position:relative;left:auto!important;top:auto!important;width:100%!important;height:auto!important;margin:0 0 10vw}p{white-space:pre-wrap!important;font-size:clamp(14px,2vw,17px)!important;line-height:1.45!important;overflow-wrap:anywhere}article img[style]{width:80%!important;max-width:440px!important}img:nth-of-type(even){margin-left:auto}}@font-face{font-family:'EB Garamond';src:url(./assets/03.woff2)}@media(max-width:960px){article img#comet-ornament[style]{width:107px!important;margin:14vw auto!important}}
 </style><!--Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
 
@@ -299,7 +299,20 @@ Promise.all([photo.decode(),art.decode()]).then(()=>{
 <p style="left:52.265625cqw;top:135.937500cqw;width:20.546875cqw;z-index:21;font-family:'EB Garamond',Inter,sans-serif;font-weight:400;font-size:1.250000cqw;line-height:1.3125;letter-spacing:0.000000cqw;text-align:left;color:rgba(255,255,255,1);opacity:1;">A boy with golden hair
 
 But your soul is violet; your eye can see the poetry that flows through things, all things</p>
-<img style="left:24.531250cqw;top:196.171875cqw;width:24.296875cqw;z-index:31;height:33.046875cqw;max-width:404.3px" alt="Screenshot 2026-12-29 at 1.22.51 AM 1" src="./assets/09.png">
+<video id="sunset-ucla" aria-label="Sunset, UCLA" style="left:24.531250cqw;top:196.171875cqw;width:24.296875cqw;z-index:31;height:33.046875cqw;" autoplay muted loop playsinline poster="./assets/sunset-start.jpg" preload="auto" src="./assets/sunset-loop.mp4"></video>
+<script>(()=>{
+ const video=document.getElementById('sunset-ucla');
+ video.muted=true;
+ video.pause();
+ const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries){
+     if(!entry.isIntersecting)video.pause();
+     else video.play().catch(e=>{if(e.name!=='AbortError')video.controls=true});
+   }
+ });
+ observer.observe(video);
+ video.onclick=()=>{if(!video.controls){if(video.paused)video.play();else video.pause()}};
+})();</script>
 <p style="left:52.421875cqw;top:206.171875cqw;width:20.546875cqw;z-index:20;font-family:'EB Garamond',Inter,sans-serif;font-weight:400;font-size:1.250000cqw;line-height:1.3125;letter-spacing:0.000000cqw;text-align:left;color:rgba(255,255,255,1);opacity:1;"><em>Sunset, UCLA</em>
 We cast long shadows in the grass.
 
